@@ -1,3 +1,3 @@
-Android development exemples.
+Android development examples.
 
 * [SQLite CRUD](SQLiteCRUD) 
